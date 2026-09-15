@@ -1,6 +1,7 @@
 # AGENTS.md — Instructions for AI and Coding Agents
 
-This repository specifies an experimental institutional architecture. Agents working here must distinguish **engineering precision** from **institutional authority**.
+This repository documents a consolidated institutional model for external review,
+with experimental implementation profiles. Agents working here must distinguish **engineering precision** from **institutional authority**.
 
 Your job is to make specified semantics precise, testable, internally consistent and implementable. Your job is **not** to invent institutional semantics when the specification is silent.
 
@@ -270,4 +271,18 @@ Ordinary coordination conversation
 → next coordination cycle
 ```
 
-Do not expand into Common Table, MGP, generalized settlement, token design, or a universal governance ontology unless a task explicitly moves the scope.
+The documentation now covers the integrated model, including Common Table, MGP,
+Kudos, Social Oracle, MMDA and learning. Keep the executable reference slice bounded
+unless explicitly asked to extend it. Do not confuse limited implementation scope
+with permission to omit already-defined parts of the conceptual model.
+
+## 15. Consolidation and author clarification
+
+The author considers the theoretical model sufficiently developed to document and
+seek external feedback. Do not require new pilots before completing that work.
+Distinguish conceptual definition, local implementation choices and empirical
+results. Ask concrete questions in conversation when a material author decision
+is missing; do not turn ordinary community-configurable parameters into blockers.
+
+Snapshot silence means no explicit review (ADR-0001). Preserve this in prompts,
+examples and projections. Do not infer agreement or authorization from no response.

@@ -19,11 +19,23 @@ timezone presence, open vocabularies, and extension preservation.
 `fixtures.json` records the expected keyword and instance path for each negative
 case, so rejection for an unrelated reason does not satisfy that case.
 
+## Worked example checks
+
+`test_agreement_loop.py` adds 13 checks for the synthetic
+[recurring-meeting example](../examples/recurring-meeting/README.md): Core record
+conformance, expected projection, retained history, review/status/silence not
+granting authority, pending or denied replacements, scope and occupancy validity,
+missing sources, competing replacements, challenge visibility and lack of
+execution inference. Run the projection with:
+
+```sh
+.venv/bin/python reference/agreement_loop.py
+```
+
 ## Coverage boundary
 
-These are schema conformance tests, not an institutional runtime or end-to-end
-Agreement Loop. They do not resolve references, establish authority, infer
-verification, implement occupancy intervals, replay history, or compute projections.
-These require the decisions listed in RFC-0001 and RFC-0002. No passing test asserts
-that a schema-valid record is institutionally accepted. The recurring-meeting
-workflow remains future work, as described in `examples/README.md`.
+Core fixtures validate envelopes, not institutional legitimacy. The additional
+harness uses stipulated trusted process records and a single explicit local policy;
+it checks their consistency but does not authenticate them. It is not a general
+authority resolver, natural-language extractor, event store or execution service.
+No passing test proves a policy legitimate or an institution effective.

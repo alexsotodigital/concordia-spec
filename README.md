@@ -1,148 +1,93 @@
 # Concordia Institutional State Specification
 
-**Version:** v0.1 (starter draft)  
-**Status:** Experimental  
-**Canonical implementation hypothesis:** not yet validated
+**Edition:** v0.1 — consolidated model for external review
+**Conceptual status:** sufficiently developed for external discussion and implementation feedback
+**Implementation status:** experimental Core schemas and a bounded reference example
 
-Concordia explores whether AI can make **living institutional state** cheap enough to maintain: a provenance-aware graph connecting what an institution intended, what it agreed, who acted under what authority, what happened, what evidence exists, and how the institution changed as a result.
+Concordia is an AI-assisted institutional coordination system built on a living
+graph of institutional state. It connects what a group intends, agrees,
+contributes, verifies, recognizes and learns, while preserving who acted through
+which capacity and under what authority.
 
-This repository is intended to become the canonical, versioned source for the **Concordia Institutional State Specification**. It is not a claim that the architecture has been validated. The distinction used throughout the repository is:
+It brings together four capabilities:
 
-> **specified ≠ validated**
+1. **Coordination and shared state:** agreements, commitments, roles and decisions.
+2. **Contribution and capability:** the Contribution Ledger, Capability Map and Common Table.
+3. **Verification and retribution:** Social Oracle, Kudos and Mutual Growth Pool.
+4. **Learning and adaptation:** historical reconstruction, review and changes to practice.
 
-A technically competent person or AI agent should eventually be able to implement a minimal, behaviorally compatible Concordia Agreement Loop from the public specification without relying on private explanations.
+Memory is the continuity layer across this model. A community remains responsible
+for its legitimate policies and decisions; AI helps interpret, propose and apply
+bounded rules without manufacturing authority.
 
-## Current v0.1 scope
+## Start here
 
-The first vertical slice intentionally covers only what is necessary to specify and test the initial Agreement Loop:
+- [Complete specification and reading order](SPEC.md)
+- [Concrete recurring-meeting example](examples/recurring-meeting/README.md)
+- [Module contracts](modules/README.md)
+- [Reference extraction prompt](prompts/coordination-extraction.md)
+- [Schemas and their boundaries](schemas/README.md)
+- [Test setup](tests/README.md)
+- [Status, open decisions and evidence](docs/research-status.md)
+- [Design provenance](docs/design-provenance.md)
+- [How to give feedback](CONTRIBUTING.md)
 
-1. Institutional Drift and the Institutional Loop
-2. Core design invariants
-3. Core data model
-4. Relation model
-5. Actor / Role distinction
-6. Authority provenance foundations
-7. Claim / Evidence / Verification distinction
-8. Event and versioning foundations
-9. AI-assisted extraction with human authorization
-10. One end-to-end recurring-meeting example
+## Why it exists
 
-The following remain outside the normative v0.1 core until separately specified and tested:
+Institutional drift occurs when the relationships between intention, agreement,
+action, authority and evidence become difficult to reconstruct. Documents can
+survive while their institutional meaning is lost. Concordia's design response
+is to preserve those relationships as addressable records and project the minimum
+state participants need to continue coordinating.
 
-- MMDA
-- generalized Social Oracle networks
-- Contribution Ledger beyond the minimum shared semantics
-- Capability Map
-- Common Table
-- Kudos
-- Mutual Growth Pool
-- generalized settlement
-- cross-community reputation
-- broad autonomous-agent execution
-- protocol standardization / Colancers integration
+The model is intended for existing teams, cooperatives, communities and distributed
+initiatives. Participants should be able to work through familiar conversations
+and a simple shared snapshot without learning the underlying ontology.
 
-## Epistemic status vocabulary
+## What is included
 
-Every substantial section should declare one of these statuses:
+Conceptual definitions, the small Core, relation families, authority/process
+contracts, epistemic distinctions, history/projection rules, agent boundaries,
+module interfaces, extraction practice, optional infrastructure boundaries, Core
+JSON Schemas, fixtures and a synthetic executable example.
 
-| Status | Meaning |
+The repository documents the broader model even where software implementation
+remains limited. It does not ship a production platform, autonomous authority
+resolver, payment system, token or universal governance constitution.
+
+## Run the checks
+
+Requires Python 3.9 or later:
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python reference/agreement_loop.py
+```
+
+Tests cover structural conformance and the explicitly local example policy.
+They are not evidence of real-world institutional effectiveness.
+
+## Status vocabulary
+
+| Label | Meaning |
 | --- | --- |
-| **Invariant** | A foundational design constraint currently treated as stable enough to design around. |
-| **Specified** | Defined precisely enough to implement, but not necessarily validated in practice. |
-| **Experimental** | An implementation hypothesis currently being tested. |
-| **Open Question** | Deliberately unresolved. Implementations must not silently invent a canonical answer. |
+| Invariant | Foundational design constraint |
+| Specified | Described contract or conceptual rule |
+| Experimental | Concrete implementation choice subject to revision |
+| Open Question | A deliberately unresolved design decision |
 
-## Repository map
+The theoretical model can be ready for feedback while implementation choices and
+empirical questions remain open. **Specified is not the same as empirically
+validated.** Community-specific parameters are identified as policy choices.
 
-```text
-concordia-spec/
-├── README.md
-├── AGENTS.md
-├── CHANGELOG.md
-├── spec/
-│   ├── 00-overview.md
-│   ├── 01-invariants.md
-│   ├── 02-core-data-model.md
-│   └── 03-relation-model.md
-├── schemas/
-├── examples/
-├── rfcs/
-├── adr/
-└── tests/
-```
+## Evolution and publication
 
-## Architectural distinction
+GitHub is the versioned source; a future reading interface can project these same
+files. See [CHANGELOG](CHANGELOG.md), [RFCs](rfcs/README.md), [ADRs](adr/README.md)
+and [agent instructions](AGENTS.md). An RFC is not an accepted decision merely
+because it appears in the repository.
 
-Concordia currently separates four layers:
-
-```text
-Institutional Loop
-    describes how the institution changes
-
-Institutional Graph
-    preserves objects, relations, provenance, authority and history
-
-Shared Institutional State
-    projects the minimum state required for continued coordination
-
-Surfaces / Modules
-    provide opinionated workflows over the graph
-```
-
-The current working Institutional Loop is:
-
-```text
-Shared Intent
-  → Coordination
-  → Contribution
-  → Verification
-  → Recognition / Distribution
-  → Learning
-  → Adaptation
-  ↺
-```
-
-Institutional memory is not another step in the loop. It is the **continuity layer** that lets the steps remain intelligible across time.
-
-## Initial experimental question
-
-The first implementation should be designed to test:
-
-> **Can an AI-assisted workflow turn ordinary coordination conversations into a small, human-validated institutional graph that is accurate and useful enough to improve continuity, without requiring participants to understand the underlying ontology?**
-
-Primary dimensions to measure include:
-
-- fidelity;
-- human correction burden;
-- downstream continuity utility;
-- ontology invisibility;
-- maintenance overhead;
-- retrospective usefulness.
-
-A central failure condition is:
-
-> If maintaining structured institutional state consistently requires as much or more human effort than reconstructing the relevant context manually, the graph approach should not remain the primary coordination interface.
-
-## Governance of this specification
-
-The specification is expected to evolve through:
-
-- explicit versioning;
-- Architecture Decision Records (ADRs) for accepted design decisions;
-- RFCs for unresolved or consequential proposals;
-- experiments that can modify or deprecate previously specified semantics;
-- changelog entries linking specification changes to evidence where available.
-
-No component should be promoted from **Experimental** to a stable status merely because it is elegant or implementable.
-
-## License
-
-**TBD before public release.** Do not add a license without an explicit project decision.
-
-## First verifiable Core slice
-
-Experimental JSON Schemas and positive/negative fixtures now cover Object,
-Relation, Actor and Role. See [schema boundaries](schemas/README.md),
-[test setup and command](tests/README.md), and [unresolved RFCs](rfcs/README.md).
-Validation checks record structure and timestamps; it does not establish
-institutional authority or implement the complete Agreement Loop.
+**License:** not yet selected. Choose explicitly before a public reuse release.
+This edition does not change repository visibility or publish a separate site.

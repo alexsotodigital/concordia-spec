@@ -1,0 +1,16 @@
+{
+  "current": [
+    "commitment_3"
+  ],
+  "pending": [
+    "commitment_1"
+  ],
+  "contested": [
+    "commitment_3"
+  ],
+  "accepted_decisions": [
+    "decision_1",
+    "decision_2"
+  ],
+  "executed": []
+}

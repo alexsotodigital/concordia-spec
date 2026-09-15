@@ -33,8 +33,8 @@ required envelope structure and documents the following local choices:
 ## Decision review — proposals for the first Agreement Loop
 
 **All recommendations below are proposed, not accepted.** The written basis is
-identified separately from each proposed design choice. No schema, normative
-specification, or ADR is changed by this review. The example is synthetic; it
+identified separately from each proposed design choice. This RFC does not itself accept a canonical wire contract. The later
+[ADR-0001](../adr/0001-snapshot-silence.md) resolves only snapshot silence. The example is synthetic; it
 provides a design test, not empirical validation or a source of actual authority.
 
 ### Shared case: recurring editorial meeting
@@ -175,11 +175,12 @@ This recommendation needs a worked example before acceptance as a Core rule.
 | Relation integrity | Add only named local graph checks in the future example | Actor-to-Role occupancy can be tested without canonizing all endpoint/cardinality rules |
 | Event/StateTransition | Keep RFC-0001 open | Compare reconstruction from the worked example before choosing a primitive |
 
-## Proposed next verification step
+## Verification criteria
 
 After review, build a separately labeled experimental recurring-meeting example
-with these observable cases. The following are **planned checks, not passing
-tests or implemented functionality**:
+with these observable cases. The following are **review criteria, not claims of general implementation**.
+The later [worked example](../examples/recurring-meeting/README.md) exercises a
+bounded subset; its tests and limitations are documented separately:
 
 | Case | Expected observable result under the proposed local profile |
 | --- | --- |
@@ -234,3 +235,12 @@ the recurring-meeting example before choosing normative contracts.
 ## Decision
 Pending. No subtype taxonomy, authority algorithm, interval contract, confidence
 score, economic right, or canonical namespace syntax is established by this PR.
+
+## Consolidation update — 2026-09-15
+
+The author requested complete documentation of the already-developed model before
+external feedback. See [SPEC.md](../SPEC.md). This RFC now tracks standardization
+of the local wire profile, not permission to document the conceptual model.
+Community policy parameters remain configurable rather than universally unresolved.
+The recurring-meeting example provides concrete local choices without closing
+Event/StateTransition membership or all interoperability questions.

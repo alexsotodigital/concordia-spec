@@ -46,3 +46,20 @@ All notable specification changes should be recorded here.
 - Expanded RFC-0002 with proposed decisions, alternatives, tradeoffs and a synthetic
   recurring-meeting case. Acceptance criteria are planned checks, not implemented
   behavior. All recommendations remain pending; schemas and normative text are unchanged.
+
+### Consolidated model for external review — 2026-09-15
+
+- Added the specification reading guide, semantic object definitions, authority
+  and process contract, epistemic/challenge model, history/projection rules, agent
+  runtime, infrastructure boundaries and source provenance.
+- Documented the integrated module architecture: Agreement Loop, Contribution
+  Ledger, Capability Map, Common Table, Social Oracle, MGP, Kudos, MMDA,
+  Deliberative Review and Learning.
+- Preserved the founding-stage MGP definition and explicit community parameters;
+  did not invent universal economic rates or deploy financial mechanisms.
+- Added a four-output extraction prompt and accepted ADR-0001: silence is no
+  explicit review and cannot confirm agreements or authorize changes.
+- Added a synthetic recurring-meeting graph, expected projection, local reference
+  harness and 13 behavioral/conformance checks (78 tests total).
+- Updated agent guidance to distinguish full conceptual documentation from bounded
+  software scope. No new pilot is required to present the model for feedback.
