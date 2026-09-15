@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alexsotodigital/concordia-spec/schemas/actor.schema.json",
+  "title": "Actor",
+  "description": "Experimental v0.1 structural profile; see schemas/README.md and RFC-0002. Validation grants no institutional authority.",
+  "allOf": [
+    {
+      "$ref": "object.schema.json"
+    },
+    {
+      "properties": {
+        "type": {
+          "const": "actor"
+        }
+      }
+    }
+  ]
+}

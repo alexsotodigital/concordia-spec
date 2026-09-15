@@ -138,3 +138,11 @@ No component should be promoted from **Experimental** to a stable status merely 
 ## License
 
 **TBD before public release.** Do not add a license without an explicit project decision.
+
+## First verifiable Core slice
+
+Experimental JSON Schemas and positive/negative fixtures now cover Object,
+Relation, Actor and Role. See [schema boundaries](schemas/README.md),
+[test setup and command](tests/README.md), and [unresolved RFCs](rfcs/README.md).
+Validation checks record structure and timestamps; it does not establish
+institutional authority or implement the complete Agreement Loop.

@@ -24,3 +24,19 @@ All notable specification changes should be recorded here.
 - confidence model;
 - event/versioning implementation;
 - exact Agreement Loop schemas and fixtures.
+
+## [Unreleased]
+
+### Added
+
+- Experimental Draft 2020-12 structural profiles for Object, Relation, Actor and Role.
+- Positive and negative fixtures, offline schema resolution, explicit timestamp
+  format assertions, and a runnable Python validation suite.
+- Documentation of the validation boundary and local serialization choices.
+- Draft RFC-0001 for Event/StateTransition and RFC-0002 for unresolved Core wire contracts.
+
+### Unresolved
+
+- No Core primitive, institutional authority rule, canonical namespace, or accepted
+  ADR is introduced. Agreement Loop execution and graph integrity remain outside
+  this structural slice.
