@@ -40,3 +40,9 @@ All notable specification changes should be recorded here.
 - No Core primitive, institutional authority rule, canonical namespace, or accepted
   ADR is introduced. Agreement Loop execution and graph integrity remain outside
   this structural slice.
+
+### RFC review
+
+- Expanded RFC-0002 with proposed decisions, alternatives, tradeoffs and a synthetic
+  recurring-meeting case. Acceptance criteria are planned checks, not implemented
+  behavior. All recommendations remain pending; schemas and normative text are unchanged.
