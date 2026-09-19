@@ -5,6 +5,8 @@
 Start with SPEC.md. README.md describes scope and status; SUMMARY.md indexes the
 reading order. The files are the source of truth for this edition.
 
+- [Edition](docs/v0.1.md): v0.1 identity, scope and publication state.
+- [Review guide](docs/review-guide.md): reading routes and feedback questions.
 - [Specification](SPEC.md): conceptual model and reading order.
 - [Invariants](spec/01-invariants.md): design constraints.
 - [Modules](modules/README.md): shared-state interfaces and community policy boundaries.

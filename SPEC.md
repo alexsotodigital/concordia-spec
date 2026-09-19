@@ -1,6 +1,9 @@
 # Concordia Institutional State Specification
 
-## Reading guide — consolidated model for external review
+## Reading guide — v0.1
+
+See [edition notes](docs/v0.1.md) for scope and release state, or use the
+[external-reader guide](docs/review-guide.md) for a focused review.
 
 Concordia maintains the relationship between what a group intends, agrees,
 contributes, verifies, recognizes and learns. It combines a small shared graph
@@ -71,6 +74,8 @@ system. [Tests](tests/README.md) state exactly what is checked.
 ## How to interpret requirements
 
 **Invariant** marks a design constraint; **Specified** marks a described contract;
+**Specified** can describe a conceptual rule or interface without supplying a
+complete machine-readable contract; each section states its level.
 **Experimental** marks a concrete implementation choice open to revision;
 **Open Question** marks a genuinely unsettled decision. These labels describe
 specific sections, not whether the whole project is worth presenting.

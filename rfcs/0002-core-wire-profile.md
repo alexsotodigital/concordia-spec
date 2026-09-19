@@ -68,7 +68,8 @@ and provenance contracts; inference makes the distinction unreliable.
 **Case and acceptance criterion:** replacing Maya with another editor leaves
 `role_editor` identifiable and preserves the earlier occupancy record. An actor
 record cannot substitute for a role record. Existing discriminator tests cover
-only structural separation; temporal occupancy remains unimplemented.
+only structural separation. The local example separately checks occupancy
+intervals; a general temporal occupancy contract remains open.
 
 **Tradeoff:** lowercase type values become an interoperability commitment. If
 accepted, future actor subtypes must not replace the `actor` discriminator without
@@ -159,7 +160,8 @@ the projection must expose the conflict instead of selecting the latest one.
 commitment without standardizing an additional entity ID. Cross-revision grouping
 and concurrent-change resolution remain open. Ordinary storage metadata need not
 be frozen by this proposal; its scope is significant institutional record content.
-This recommendation needs a worked example before acceptance as a Core rule.
+The worked example now illustrates this choice. Canonical acceptance still
+requires a separate decision; an example alone does not settle interoperability.
 
 ### Supporting choices and deliberate deferrals
 
@@ -172,13 +174,13 @@ This recommendation needs a worked example before acceptance as a Core rule.
 | Temporal occupancy | Supply explicit local validity evidence before evaluating authority | A former coordinator must not authorize a later change merely because an old occupancy edge exists |
 | Namespaces | Keep extensions open; defer canonical grammar | The local example must not require Core to recognize every module type |
 | Status vocabulary | Keep Core open; define the example's projection mapping explicitly | A contested record can remain visible without being silently treated as accepted |
-| Relation integrity | Add only named local graph checks in the future example | Actor-to-Role occupancy can be tested without canonizing all endpoint/cardinality rules |
+| Relation integrity | Retain the named local graph checks in the worked example | Actor-to-Role occupancy can be tested without canonizing all endpoint/cardinality rules |
 | Event/StateTransition | Keep RFC-0001 open | Compare reconstruction from the worked example before choosing a primitive |
 
 ## Verification criteria
 
-After review, build a separately labeled experimental recurring-meeting example
-with these observable cases. The following are **review criteria, not claims of general implementation**.
+Evaluate the separately labeled experimental recurring-meeting example against
+these observable cases. The following are **review criteria, not claims of general implementation**.
 The later [worked example](../examples/recurring-meeting/README.md) exercises a
 bounded subset; its tests and limitations are documented separately:
 
@@ -233,8 +235,8 @@ Actor/Role occupancy, contested relations, provenance, history and projection in
 the recurring-meeting example before choosing normative contracts.
 
 ## Decision
-Pending. No subtype taxonomy, authority algorithm, interval contract, confidence
-score, economic right, or canonical namespace syntax is established by this PR.
+Pending. No universal subtype taxonomy, authority algorithm, interval contract, confidence
+score, economic right, or canonical namespace syntax is accepted by this RFC.
 
 ## Consolidation update — 2026-09-15
 

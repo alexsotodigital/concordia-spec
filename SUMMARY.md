@@ -1,7 +1,9 @@
 # Contents
 
-- [Concordia Institutional State Specification](README.md)
-- [Concordia Institutional State Specification](SPEC.md)
+- [Overview and starting points](README.md)
+- [v0.1 edition notes](docs/v0.1.md)
+- [Guide for external readers](docs/review-guide.md)
+- [Specification architecture and reading order](SPEC.md)
 - [00 — Overview](spec/00-overview.md)
 - [01 — Core Design Invariants](spec/01-invariants.md)
 - [02 — Core Data Model](spec/02-core-data-model.md)

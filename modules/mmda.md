@@ -44,7 +44,8 @@ One clear process recommendation with bounded safeguards and uncertainty; delibe
 
 ## Existing prototype, preserved as a reference
 
-The project contains an MMDA recommender prototype. Its default mapping is:
+The design sources include an MMDA recommender prototype, summarized here; this
+repository does not ship a runnable MMDA engine. Its reference mapping is:
 
 | Decision domain | Prototype default |
 | --- | --- |

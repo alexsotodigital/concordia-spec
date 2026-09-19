@@ -1,7 +1,9 @@
 # Concordia Institutional State Specification
 
 **Edition:** v0.1 — consolidated model for external review
+
 **Conceptual status:** sufficiently developed for external discussion and implementation feedback
+
 **Implementation status:** experimental Core schemas and a bounded reference example
 
 Concordia is an AI-assisted institutional coordination system built on a living
@@ -21,6 +23,9 @@ for its legitimate policies and decisions; AI helps interpret, propose and apply
 bounded rules without manufacturing authority.
 
 ## Start here
+
+- [v0.1 edition notes](docs/v0.1.md)
+- [Brief guide for external readers](docs/review-guide.md)
 
 - [Complete specification and reading order](SPEC.md)
 - [Concrete recurring-meeting example](examples/recurring-meeting/README.md)

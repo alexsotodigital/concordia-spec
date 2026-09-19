@@ -1,5 +1,8 @@
 # Giving feedback and contributing
 
+For focused questions and a short response template, use the
+[external-reader guide](docs/review-guide.md).
+
 Start with [SPEC.md](SPEC.md) for the complete map or the
 [worked example](examples/recurring-meeting/README.md) for a concrete route.
 The current edition is intended to make the model understandable and criticizable.
