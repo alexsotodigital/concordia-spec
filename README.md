@@ -24,6 +24,9 @@ bounded rules without manufacturing authority.
 
 ## Start here
 
+- [Interactive private demo](demo/README.md)
+- [Implementation map](docs/implementation-map.md)
+
 - [v0.1 edition notes](docs/v0.1.md)
 - [Brief guide for external readers](docs/review-guide.md)
 

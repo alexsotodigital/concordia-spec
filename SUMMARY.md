@@ -1,5 +1,8 @@
 # Contents
 
+- [Interactive private demo](demo/README.md)
+- [Implementation map](docs/implementation-map.md)
+
 - [Overview and starting points](README.md)
 - [v0.1 edition notes](docs/v0.1.md)
 - [Guide for external readers](docs/review-guide.md)
