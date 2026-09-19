@@ -1,0 +1,479 @@
+[
+  {
+    "file": "examples/fixtures/object/valid/minimal.json",
+    "schema": "object",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/object/valid/extensions-and-contestation.json",
+    "schema": "object",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-id.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-type.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-schema_version.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-status.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-created_at.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-created_by.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-content.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/object/invalid/numeric-id.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/object/invalid/empty-id.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "minLength",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/object/invalid/invalid-calendar-date.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/object/invalid/missing-timezone.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/object/invalid/unsupported-version.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "schema_version"
+    ]
+  },
+  {
+    "file": "examples/fixtures/object/invalid/wrong-payload-type.json",
+    "schema": "object",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "content"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/valid/minimal.json",
+    "schema": "relation",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/relation/valid/extensions-and-contestation.json",
+    "schema": "relation",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-id.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-type.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-schema_version.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-status.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-created_at.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-created_by.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-source.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-target.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/numeric-id.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/empty-id.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "minLength",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/invalid-calendar-date.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/missing-timezone.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/unsupported-version.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "schema_version"
+    ]
+  },
+  {
+    "file": "examples/fixtures/relation/invalid/wrong-payload-type.json",
+    "schema": "relation",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "source"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/valid/minimal.json",
+    "schema": "actor",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/actor/valid/extensions-and-contestation.json",
+    "schema": "actor",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-id.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-type.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-schema_version.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-status.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-created_at.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-created_by.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-content.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/numeric-id.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/empty-id.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "minLength",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/invalid-calendar-date.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/missing-timezone.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/unsupported-version.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "schema_version"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/wrong-kind.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "type"
+    ]
+  },
+  {
+    "file": "examples/fixtures/actor/invalid/wrong-payload-type.json",
+    "schema": "actor",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "content"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/valid/minimal.json",
+    "schema": "role",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/role/valid/extensions-and-contestation.json",
+    "schema": "role",
+    "valid": true
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-id.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-type.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-schema_version.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-status.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-created_at.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-created_by.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-content.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "required",
+    "path": []
+  },
+  {
+    "file": "examples/fixtures/role/invalid/numeric-id.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/empty-id.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "minLength",
+    "path": [
+      "id"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/invalid-calendar-date.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/missing-timezone.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "format",
+    "path": [
+      "created_at"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/unsupported-version.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "schema_version"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/wrong-kind.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "const",
+    "path": [
+      "type"
+    ]
+  },
+  {
+    "file": "examples/fixtures/role/invalid/wrong-payload-type.json",
+    "schema": "role",
+    "valid": false,
+    "keyword": "type",
+    "path": [
+      "content"
+    ]
+  }
+]

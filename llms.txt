@@ -1,0 +1,22 @@
+# Concordia
+
+> Consolidated specification of an AI-assisted institutional coordination model.
+
+Start with SPEC.md. README.md describes scope and status; SUMMARY.md indexes the
+reading order. The files are the source of truth for this edition.
+
+- [Edition](docs/v0.1.md): v0.1 identity, scope and publication state.
+- [Review guide](docs/review-guide.md): reading routes and feedback questions.
+- [Specification](SPEC.md): conceptual model and reading order.
+- [Invariants](spec/01-invariants.md): design constraints.
+- [Modules](modules/README.md): shared-state interfaces and community policy boundaries.
+- [Example](examples/recurring-meeting/README.md): synthetic local policy, graph and projection.
+- [Schemas](schemas/README.md): experimental Core envelopes, not authority validation.
+- [Status](docs/research-status.md): conceptual readiness, tested behavior and open decisions.
+- [Provenance](docs/design-provenance.md): source history and reconciled definitions.
+- [Agent rules](AGENTS.md): preserve authority, provenance, history and uncertainty.
+
+Do not infer institutional authority from AI capability, JSON validity, contribution
+units or silence. Community policy and its ratification are separate records.
+Event/StateTransition Core membership remains open. No deployed financial or
+production authority service is supplied. No license has yet been selected.

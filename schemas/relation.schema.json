@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/alexsotodigital/concordia-spec/schemas/relation.schema.json",
+  "title": "Relation",
+  "description": "Experimental v0.1 structural profile; see schemas/README.md and RFC-0002. Validation grants no institutional authority.",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/envelope"
+    },
+    {
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source",
+        "target"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,29 @@
 # Changelog
 
-All notable specification changes should be recorded here.
+## [v0.1] — prepared for integration, unreleased
+
+### Included
+
+- Consolidated institutional model, semantic objects, authority/process,
+  epistemics/challenge, history/projections, agent runtime and infrastructure.
+- Module contracts for coordination, contribution/capability, recognition,
+  contingent retribution and learning.
+- Experimental Core schemas, 63 fixtures, and a bounded synthetic Agreement Loop.
+- ADR-0001: silence is no explicit review and cannot authorize changes.
+- Design provenance, reference prompt and contribution guidance.
+
+### Editorial preparation — 2026-09-19
+
+- Added VERSION, edition notes and a brief external-reader guide.
+- Reconciled outdated scope and RFC implementation statements; improved navigation.
+- Preserved schema and reference behavior; validation comprises 78 tests.
+
+### Open boundaries
+
+Event/StateTransition Core membership and canonical wire conventions remain in
+RFC-0001/0002. The example uses stipulated trusted process records and local policy;
+it is not a production authority or execution service. Licensing and publication
+remain separate decisions. See [edition notes](docs/v0.1.md).
 
 ## [0.1.0-starter] — 2026-09-04
 
