@@ -286,3 +286,23 @@ is missing; do not turn ordinary community-configurable parameters into blockers
 
 Snapshot silence means no explicit review (ADR-0001). Preserve this in prompts,
 examples and projections. Do not infer agreement or authorization from no response.
+
+## 16. Complexity and selective infrastructure
+
+Before proposing a mechanism, ask:
+
+- Does it introduce a needed institutional capability, or merely a more complicated
+  implementation of an existing one?
+- Could the same outcome be achieved sufficiently well with a document, database
+  field, signed statement or human process?
+
+Complexity must earn its place by providing a property the simpler layer cannot
+provide sufficiently well. State the missing property and how the improvement
+could be observed. Do not infer that public, verifiable and challengeable are
+interchangeable. Apply selective onchain use and proportional disclosure in
+[the infrastructure specification](spec/09-infrastructure.md).
+
+A design principle does not authorize a new Transparency primitive, contestability
+score, mandatory disclosure taxonomy, universal jury, staking/slashing rule or
+onchain challenge contract. Such mechanisms require a concrete case and the
+existing RFC discipline. Do not publish evidence or authority chains by default.

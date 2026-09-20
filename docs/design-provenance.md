@@ -48,3 +48,17 @@ local data encoding are editorial/engineering work. They are not new empirical
 findings. Community-specific example policies are labeled and carry no authority
 outside the example. Existing RFC proposals remain proposals unless an explicit
 decision supersedes them.
+
+## Selective verifiability clarification — 2026-09-20
+
+Source: the author-supplied design note beginning “Sí. Lo que incorporaría a la
+spec no es ‘más blockchain’”, supplied with a request to incorporate it into the
+repository. This change captures selective infrastructure, independent visibility /
+verification / challenge capabilities, proportional disclosure and the burden of
+proof for complexity. These are design rules, not field findings or a decision to
+build a new module. No specific chain's guarantees were evaluated.
+
+The note's external-comment reference was not supplied as source evidence and is
+not used to establish any claim. Existing Core invariants and authority-resolution
+rules remain unchanged; the clarification applies their legibility and challenge
+boundaries. Integration-specific mechanisms remain subject to RFC review.

@@ -120,6 +120,14 @@ Implementations SHOULD capture and expose only the state necessary for the relev
 
 Privacy, ambiguity and legitimate disagreement are design constraints, not data-quality defects.
 
+### Application: selective public verifiability
+
+**Status: Specified design guidance applying I-10, not an additional invariant.**
+Public or cryptographically verifiable infrastructure should be used only when
+its properties materially improve the institutional process. Apply
+[selective verifiability and proportional disclosure](09-infrastructure.md)
+without assuming that state must become public or onchain.
+
 ## I-11 — Recording does not create economic entitlement
 
 Where contribution and recognition modules are present, the architecture MUST preserve the distinction:
