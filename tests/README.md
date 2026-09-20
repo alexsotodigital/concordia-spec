@@ -39,3 +39,9 @@ harness uses stipulated trusted process records and a single explicit local poli
 it checks their consistency but does not authenticate them. It is not a general
 authority resolver, natural-language extractor, event store or execution service.
 No passing test proves a policy legitimate or an institution effective.
+
+## Interactive demo checks
+
+`test_demo.py` adds six checks for the generated guided scenarios, including
+Core conformance and parity with the existing final projection. After changing
+example inputs, run `python3 demo/build.py` before the test suite.
