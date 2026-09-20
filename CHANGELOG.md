@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — selective public verifiability
+
+- Clarified selective onchain use, proportional disclosure and independent public,
+  verifiable and challengeable capabilities.
+- Connected consequential public state to a recognized institutional challenge path.
+- Added a simpler-alternative decision test and agent guidance on complexity.
+- No Core primitive, schema, authority rule or deployed integration changed.
+
 ## Unreleased — private interactive demonstration
 
 - Added a guided Spanish Agreement Loop demo generated from the existing reference.

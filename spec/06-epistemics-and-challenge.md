@@ -39,6 +39,34 @@ Resolution records the disposition, responding authority, procedure and reasons,
 including any correction or replacement. Resolving a challenge does not delete it.
 A new objection can remain possible under the applicable appeal process.
 
+## Public contestability
+
+Public contestability is a design property, not a separate module. Meaningful
+challenge requires a connected path:
+
+```text
+inspectable state → provenance → grounds for challenge → challenge submission
+→ recognized review path → possible correction / supersession
+```
+
+Consequential public state SHOULD expose sufficient provenance to support meaningful
+challenge where the institution permits it. Publicly verifiable consequential state
+SHOULD specify how inconsistencies can be reported, who may submit a challenge,
+which process reviews it, and how its disposition reaches the recorded state.
+Eligibility to submit or decide a challenge comes from the applicable policy;
+public access alone grants neither. An absent or restricted review path should be
+visible as a limitation, not described as full public contestability.
+
+Public or cryptographic infrastructure can support inspectability, provenance and
+checking some grounds for challenge. It does not by itself provide a submission
+process, legitimate reviewer or authorized correction. Those remain institutional
+responsibilities. Existing rules for challenge effects and resolution above apply;
+no universal jury, suspension rule or settlement mechanism is introduced here.
+
+Provenance disclosure remains subject to
+[proportional disclosure](09-infrastructure.md). Neither public visibility nor a
+cryptographic proof requires all supporting evidence to be public.
+
 ## Classify before aggregating
 
 | Input | Treatment |
