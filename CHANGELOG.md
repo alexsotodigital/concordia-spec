@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2 — 2026-10-09
+
+- Adopted Coordination Model v0.2 (RFC-0003, ADR-0002) as the current semantic model.
+- Preserved the standalone v0.1 draft for comparison and updated entry points.
+- Documentation VERSION is 0.2; executable schemas and demo remain profile 0.1.
+- New semantic acceptance cases remain to be implemented and evaluated.
+
+
 ## Unreleased — selective public verifiability
 
 - Clarified selective onchain use, proportional disclosure and independent public,

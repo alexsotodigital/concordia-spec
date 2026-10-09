@@ -1,8 +1,13 @@
 # Concordia Institutional State Specification
 
-## Reading guide — v0.1
+## Reading guide — v0.2
 
-See [edition notes](docs/v0.1.md) for scope and release state, or use the
+The current minimal semantic model is [Coordination Model v0.2](rfcs/0003-coordination-model-v0.2.md),
+adopted in [ADR-0002](adr/0002-coordination-model-v0.2.md). The chapters below
+preserve the broader institutional architecture; they are not an expanded list
+of mandatory Coordination Core primitives. Implementation remains on profile 0.1.
+
+See [historical v0.1 edition notes](docs/v0.1.md) for scope and release state, or use the
 [external-reader guide](docs/review-guide.md) for a focused review.
 
 Concordia maintains the relationship between what a group intends, agrees,

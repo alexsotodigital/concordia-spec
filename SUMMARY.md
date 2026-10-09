@@ -36,5 +36,7 @@
 - [Architecture Decision Records](adr/README.md)
 - [Changelog](CHANGELOG.md)
 
-- [Proposed Coordination Model v0.2 (RFC-0003)](rfcs/0003-coordination-model-v0.2.md)
+- [Current Coordination Model v0.2 (accepted RFC-0003)](rfcs/0003-coordination-model-v0.2.md)
 - [Coordination Model v0.1 — reference draft](docs/coordination-model-v0.1.md)
+
+- [Adoption of Coordination Model v0.2](adr/0002-coordination-model-v0.2.md)

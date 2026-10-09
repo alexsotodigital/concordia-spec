@@ -1,6 +1,9 @@
 # RFC-0003 — Concordia Coordination Model v0.2
 
-**Estado: propuesta para revisión; no adoptada ni implementada.**
+**Estado: aceptado como Coordination Model vigente por Alex Soto el 2026-10-09.**
+
+Decisión: [ADR-0002](../adr/0002-coordination-model-v0.2.md). La adopción semántica
+no implica implementación ni validación de sus nuevos contratos.
 
 **Fecha: 2026-10-09.**
 
@@ -23,7 +26,7 @@ histórica. No añadir un primitivo técnico a Object / Relation / Actor / Role.
 Son dos niveles distintos: los tipos semánticos del Coordination Model se pueden
 representar mediante los contenedores técnicos del repo. Que v0.1 distinga Events
 no decide el [RFC-0001](0001-event-state-transition.md) sobre Event como primitiva
-técnica. Este documento tampoco cambia `schema_version`, VERSION ni los esquemas.
+técnica. La edición documental pasa a v0.2; `schema_version` y los esquemas siguen en 0.1.
 
 **Regla de admisión:** no crear una primitive a menos que distinguirla cambie lo
 que el agente puede comprender o hacer. Que la distinción sea útil no demuestra
@@ -315,9 +318,9 @@ No se propone que presión conductual, confianza numérica o adopción de herram
 reemplacen autoridad o aceptación. No se exige divulgar evidencias restringidas.
 Los mecanismos económicos y el Event técnico continúan fuera de esta decisión.
 
-**Decisión pendiente:** revisar el perfil semántico v0.2 y probar sus casos. No es
-un ADR aceptado. La implementación actual no verifica estos contratos nuevos y
-sus pruebas existentes no validan esta propuesta.
+**Decisión:** perfil semántico adoptado como versión vigente mediante ADR-0002.
+Los casos y preguntas de implementación siguen pendientes. La implementación
+actual no verifica estos contratos nuevos y sus pruebas existentes no los validan.
 
 ## 14. Fuentes y límites de la revisión
 

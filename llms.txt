@@ -20,3 +20,9 @@ Do not infer institutional authority from AI capability, JSON validity, contribu
 units or silence. Community policy and its ratification are separate records.
 Event/StateTransition Core membership remains open. No deployed financial or
 production authority service is supplied. No license has yet been selected.
+
+## Current minimal coordination model
+
+[Coordination Model v0.2](rfcs/0003-coordination-model-v0.2.md) is adopted by
+[ADR-0002](adr/0002-coordination-model-v0.2.md). Broader modules are context,
+not mandatory primitives. Executable schemas/demo remain on profile 0.1.

@@ -9,4 +9,4 @@ Use RFCs for consequential unresolved design changes. The first likely RFC is wh
 
 Neither RFC is accepted as a canonical wire contract. [ADR-0001](../adr/0001-snapshot-silence.md) separately records the author's snapshot-silence decision.
 
-- [RFC-0003 — Coordination Model v0.2](0003-coordination-model-v0.2.md): proposed minimal semantic update; not adopted.
+- [RFC-0003 — Coordination Model v0.2](0003-coordination-model-v0.2.md): accepted as the current semantic model; implementation work remains pending (ADR-0002).

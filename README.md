@@ -1,6 +1,12 @@
 # Concordia Institutional State Specification
 
-**Edition:** v0.1 — consolidated model for external review
+**Edition:** v0.2 — current Coordination Model
+
+Start with the [adopted Coordination Model v0.2](rfcs/0003-coordination-model-v0.2.md)
+and its [adoption decision](adr/0002-coordination-model-v0.2.md). The broader
+institutional specification remains reference context; its modules are not all
+part of the minimal Coordination Core. Core schemas and the demo still implement
+the experimental 0.1 profile, not the new v0.2 contracts.
 
 **Conceptual status:** sufficiently developed for external discussion and implementation feedback
 
