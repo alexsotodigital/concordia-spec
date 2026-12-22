@@ -1,6 +1,6 @@
 # Interactive Agreement Loop demo
 
-A private, Spanish-language guided simulation of the existing
+A Spanish-language guided simulation of the existing
 [recurring meeting](../examples/recurring-meeting/README.md). All people and actions
 are synthetic. This extends the presentation, not the institutional model.
 
@@ -15,7 +15,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory demo
 
 Open http://127.0.0.1:8765 in your browser. Stop the server with Ctrl+C.
 Alternatively, open `demo/index.html` directly; the walkthrough needs no server,
-network, dependencies or account. The two documentation links open the private GitHub repository and require access;
+network, dependencies or account. The two documentation links open the public GitHub repository;
 opening them is optional and separate from the offline walkthrough.
 
 ## Try it

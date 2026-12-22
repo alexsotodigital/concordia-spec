@@ -26,4 +26,5 @@ RFC-0001/0002. Broader economic modules remain outside the minimal Coordination 
 
 ## Decision evidence
 The author instructed: “autorizo integrarlo a main y dejar esa como la versión
-actualizada”. This records Alex's authorization; it does not assert Jan's approval.
+actualizada”. This records Alex's authorization; it does not assert the external
+implementation collaborator's approval.
