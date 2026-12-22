@@ -241,7 +241,7 @@ no convertirlo en «Compras causa los retrasos», inferir motivación o cambiar 
 regla de proveedores. Una colección sesgada de mensajes no representa toda la
 operación. No deducir causalidad de recurrencia.
 
-## 10. Casos de aceptación para el Group Bot
+## 10. Casos de aceptación para el prototipo externo de coordinación
 
 Son especificaciones de pruebas futuras, no resultados observados. Los ejemplos
 adaptan el caso de instalación de v0.1 y el contraste recibido; no describen un
@@ -285,7 +285,8 @@ No se necesita implementar scheduling, voz o conectores para estas pruebas.
   captura o comportamiento; no primitives del Coordination Core.
 - Contribution, Recognition, Value Distribution, anticaptura y economía: fuera de
   este perfil mínimo. No borrar sus módulos del repositorio amplio ni hacerlos
-  dependencias para Group Bot. Privacidad y autoridad siguen siendo restricciones.
+  dependencias para el prototipo externo de coordinación. Privacidad y autoridad
+  siguen siendo restricciones.
 
 ## 12. Preguntas por probar y tradeoffs
 
@@ -299,8 +300,9 @@ No se necesita implementar scheduling, voz o conectores para estas pruebas.
    Probar cambio de requisito y evidencia contradictoria después del cierre.
 5. ¿Qué síntesis necesita identidad y cuál es un resumen efímero? El coste de
    registro debe justificarse por revisión/reutilización real.
-6. ¿Cómo referenciar revisión de una relación en el backend de Jan? Resolver antes
-   de afirmar interoperabilidad; no se ha inspeccionado su implementación.
+6. ¿Cómo referenciar revisión de una relación en el backend del colaborador
+   externo? Resolver antes de afirmar interoperabilidad; no se ha inspeccionado
+   su implementación.
 
 La representación pequeña reduce tipos, pero traslada precisión a metadata y
 referencias. Campos libres mal definidos pueden ser tan ambiguos como una
@@ -326,16 +328,19 @@ actual no verifica estos contratos nuevos y sus pruebas existentes no los valida
 
 - Documento base descargado: `Concordia Coordination Model v0.1.md`, conservado
   sin cambios; SHA-256 `02e3133bebe6632282fbccfffb3888cbfceb8f68b81cf3700549083928f2c656`.
-- Conversación «Group Intent (c/ Jan)», consultada el 2026-10-09, y adjuntos
-  «2026-09-21 - Contraste - Concordia spec vs Group Intent» (incluida adenda del
-  7 de octubre) y «2026-10-07 - Feedback - Concordia v0.1 para Alejandro».
-  El último se declara borrador asistido pendiente de decisión de Jan; sus
-  afirmaciones no son un acuerdo conjunto ni evidencia de validación de campo.
+- Conversación privada de feedback de implementación, consultada el 2026-10-09,
+  y adjuntos: contraste entre Concordia y un prototipo externo de coordinación
+  (2026-09-21, incluida adenda del 7 de octubre) y feedback sobre Concordia v0.1
+  (2026-10-07). Estas son etiquetas descriptivas de las fuentes privadas.
+  El último se declara borrador asistido pendiente de decisión del colaborador
+  externo; sus afirmaciones no son un acuerdo conjunto ni evidencia de validación
+  de campo.
 - Repo base: `c5bb329`, con PR #1–#3 integradas. Sus módulos más amplios no son
   equivalentes al Coordination Model mínimo. La propuesta no los elimina.
 - Fuentes terminológicas primarias enlazadas en §§4, 7 y 8. Son referencias para
   decisiones de modelado, no certificación de cumplimiento de esos estándares.
 
-No se revisó código del Group Bot ni se atribuyen compromisos de implementación a
-Jan. Tampoco se reproducen journals, transcripciones personales o inferencias
-sobre la relación entre colaboradores.
+No se revisó código del prototipo externo de coordinación ni se atribuyen
+compromisos de implementación al colaborador externo. Tampoco se reproducen
+journals, transcripciones personales o inferencias sobre la relación entre
+colaboradores.

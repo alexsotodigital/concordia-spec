@@ -1,8 +1,8 @@
 # Implementation map — from reference to shared use
 
-This map accompanies the [private demo](../demo/README.md). It proposes work areas
+This map accompanies the [demo](../demo/README.md). It proposes work areas
 for a conversation between collaborators; it does not assign ownership or make
-new institutional decisions. The repository remains private, without an open license.
+new institutional decisions. The repository is public; license selection remains pending.
 
 ## What exists and what is simulated
 

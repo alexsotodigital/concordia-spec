@@ -16,7 +16,7 @@
 - Added a simpler-alternative decision test and agent guidance on complexity.
 - No Core primitive, schema, authority rule or deployed integration changed.
 
-## Unreleased — private interactive demonstration
+## Unreleased — interactive demonstration
 
 - Added a guided Spanish Agreement Loop demo generated from the existing reference.
 - Added an implementation map for collaborator planning and six scenario checks.
